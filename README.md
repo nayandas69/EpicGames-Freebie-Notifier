@@ -9,7 +9,7 @@ This script checks the Epic Games Store every hour and sends you a Discord notif
 
 ## Quick Start
 
-**Don't want to set this up yourself?** Just join my [Discord server](https://discord.gg/u9XfHZN8K9) and get notifications automatically.
+**Don't want to set this up yourself?** Just join my [Discord server](https://discord.gg/vdrsfxbEky) and get notifications automatically.
 
 ### If You Want to Run It Yourself
 
